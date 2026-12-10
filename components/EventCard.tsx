@@ -31,7 +31,8 @@ const EventCard: React.FC<EventCardProps> = ({
   const resolveImageSrc = (src: string) => {
     if (!src || src.trim() === "") return "/hmsa.png";
     if (
-      src.startsWith("/") ||
+      // Base64 JPEGs also begin with "/", so they are not site paths.
+      (src.startsWith("/") && !src.startsWith("/9j/")) ||
       src.startsWith("http://") ||
       src.startsWith("https://") ||
       src.startsWith("data:")
