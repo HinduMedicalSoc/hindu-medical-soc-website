@@ -103,16 +103,6 @@ const BACKFILLED_EVENTS: Event[] = [
     link: "https://www.instagram.com/hindumedicalsoc/",
   },
   {
-    id: "seva-medicine-dr-patil",
-    title: "Seva & Medicine with Dr. Kiran Patil",
-    date: "November 17, 2024",
-    location: "Virtual (Zoom)",
-    description:
-      "Inspirational talk with Dr. Kiran Patil on integrating selfless service (sewa) into medical training, compassion in patient care, and outreach initiatives.",
-    imageUrl: "/Event2.jpg",
-    link: "https://www.instagram.com/hindumedicalsoc/",
-  },
-  {
     id: "jc-lifestyle-med-vedic",
     title: "Journal Club: Lifestyle Medicine & Vedic Philosophy",
     date: "October 20, 2024",
@@ -130,16 +120,6 @@ const BACKFILLED_EVENTS: Event[] = [
     description:
       "Special presentation by Dr. Hetal Nayak exploring Yoga as Medicine and how Raja, Jnana, Karma, and Bhakti yoga frameworks intersect with clinical care.",
     imageUrl: "/Event1.jpeg",
-    link: "https://www.instagram.com/hindumedicalsoc/",
-  },
-  {
-    id: "intro-to-hmsa-july-2024",
-    title: "Introduction to HMSA",
-    date: "July 25, 2024",
-    location: "Virtual (Zoom)",
-    description:
-      "National webinar outlining the founding vision, mission, and four core pillars (Networking, Education, Sewa, and Research) of the society.",
-    imageUrl: "/Event3.jpg",
     link: "https://www.instagram.com/hindumedicalsoc/",
   },
   {
