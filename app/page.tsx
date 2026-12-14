@@ -7,7 +7,7 @@ import AnimatedAboutUs from "../components/AnimatedAboutUs";
 import EventCard from "../components/EventCard";
 import SmoothScroll from "@/components/SmoothScroll";
 import AdminLoginModal from "../components/AdminLoginModal";
-import { Mail, Clock, Video, ExternalLink, X, Instagram } from "lucide-react";
+import { Mail, Clock, ExternalLink, X, Instagram } from "lucide-react";
 import { db } from "@/lib/firebase";
 import {
   collection,
@@ -40,7 +40,6 @@ const BACKFILLED_EVENTS: Event[] = [
     description:
       "Interactive twice-monthly virtual gatherings featuring yoga, community games, and discussions on Hindu Medical topics with healthcare students and professionals nationwide.",
     imageUrl: "/milan.jpg",
-    link: "https://tx.ag/HMSAMilan",
   },
   {
     id: "svasthya-conference-2025",
@@ -130,7 +129,6 @@ const BACKFILLED_EVENTS: Event[] = [
     description:
       "Virtual Milan session honoring the legacy of Dr. Anandibai Joshi, the first Indian Hindu woman to earn a Western medical degree, and her trailblazing journey.",
     imageUrl: "/milan.jpg",
-    link: "https://tx.ag/HMSAMilan",
   },
 ];
 
@@ -350,16 +348,12 @@ export default function Home() {
 
                     {/* Action Bar */}
                     <div className='flex flex-wrap items-center gap-2.5 pt-1'>
-                      <a
-                        href='https://tx.ag/HMSAMilan'
-                        target='_blank'
-                        rel='noopener noreferrer'
-                        className='bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs sm:text-sm py-2 px-4 rounded-md transition duration-200 shadow-md inline-flex items-center gap-2'
+                      <button
+                        onClick={() => setIsFlyerModalOpen(true)}
+                        className='bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs sm:text-sm py-2 px-4 rounded-md transition duration-200 shadow-md'
                       >
-                        <Video size={14} />
-                        <span>Join Zoom</span>
-                        <ExternalLink size={12} className='opacity-70' />
-                      </a>
+                        See flyer for details
+                      </button>
                       <span className='text-[11px] text-slate-400 hidden sm:inline'>
                         Free & open to all healthcare students & professionals
                       </span>
@@ -513,17 +507,6 @@ export default function Home() {
                 <p><span className='font-semibold text-[#00192F]'>3rd Sunday:</span> 8:00 – 9:00 PM EST</p>
                 <p className='text-gray-500 text-[11px] pt-0.5'>Yoga · Fellowship · Discussions on Hindu Medical Topics</p>
               </div>
-
-              <a
-                href='https://tx.ag/HMSAMilan'
-                target='_blank'
-                rel='noopener noreferrer'
-                className='w-full inline-flex items-center justify-center gap-2 bg-[#00192F] hover:bg-blue-950 text-white font-semibold py-2.5 px-5 rounded-md transition shadow-sm text-sm mt-1'
-              >
-                <Video size={15} />
-                <span>Join on Zoom</span>
-                <ExternalLink size={13} className='opacity-70' />
-              </a>
             </div>
           </div>
         </div>
