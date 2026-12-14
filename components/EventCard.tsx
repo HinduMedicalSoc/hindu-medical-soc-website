@@ -43,6 +43,8 @@ const EventCard: React.FC<EventCardProps> = ({
   };
 
   const imageSrc = resolveImageSrc(imageUrl);
+  // Meeting links stay off the page so visitors can't spam-join the call.
+  const isMeetingLink = !!link && (link.includes("zoom") || link.includes("tx.ag"));
 
   return (
     <div className="bg-white rounded-xl shadow-md overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1.5 flex flex-col justify-between border border-gray-100 group">
@@ -75,7 +77,13 @@ const EventCard: React.FC<EventCardProps> = ({
         </div>
       </div>
 
-      {link && (
+      {isMeetingLink && (
+        <p className="px-5 pb-5 text-xs sm:text-sm font-semibold text-gray-500 text-center">
+          See flyer for details
+        </p>
+      )}
+
+      {link && !isMeetingLink && (
         <div className="px-5 pb-5 pt-0">
           <a
             href={link}
@@ -83,7 +91,7 @@ const EventCard: React.FC<EventCardProps> = ({
             rel={link.startsWith("http") ? "noopener noreferrer" : undefined}
             className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-hmsa-blue hover:text-white bg-amber-50 hover:bg-hmsa-blue px-4 py-2 rounded-lg border border-amber-200 hover:border-hmsa-blue transition-all duration-200 w-full justify-center shadow-sm"
           >
-            <span>{linkText || (link.includes("zoom") || link.includes("tx.ag") ? "Join Meeting" : link.includes("forms") ? "RSVP / Register" : "Learn More")}</span>
+            <span>{linkText || (link.includes("forms") ? "RSVP / Register" : "Learn More")}</span>
             <ExternalLink size={14} />
           </a>
         </div>
