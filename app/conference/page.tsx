@@ -96,7 +96,7 @@ export default function Conference() {
                 <div className="relative h-64 sm:h-80 lg:h-96 xl:h-[500px]">
                   <Image
                     src={conferenceData.heroImage}
-                    alt="Conference Hero"
+                    alt="Svasthya, HMSA National Conference 2025"
                     fill
                     className="object-cover"
                     priority
